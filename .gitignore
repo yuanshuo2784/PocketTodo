@@ -1,0 +1,16 @@
+# macOS / Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/
+
+# 生成物
+PocketTodo.xcodeproj/
+out/
+*.ipa
+
+# 系统
+.DS_Store
+Thumbs.db
